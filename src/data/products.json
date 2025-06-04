@@ -1,0 +1,286 @@
+[
+  {
+    "id": "p_001",
+    "name": "iPhone 15 Pro",
+    "brand": "Apple",
+    "category": "Electronics",
+    "subcategory": "Smartphones",
+    "defaultWarrantyPeriod": 365,
+    "extendedWarrantyAvailable": true,
+    "commonIssues": [
+      "Screen damage",
+      "Battery degradation",
+      "Camera malfunction",
+      "Water damage"
+    ],
+    "warrantyCovers": [
+      "Manufacturing defects",
+      "Hardware failures",
+      "Software issues"
+    ],
+    "warrantyExcludes": [
+      "Physical damage",
+      "Water damage",
+      "Normal wear and tear"
+    ],
+    "avgPrice": 999,
+    "releaseDate": "2023-09-22"
+  },
+  {
+    "id": "p_002",
+    "name": "Samsung QLED TV",
+    "brand": "Samsung",
+    "category": "Electronics",
+    "subcategory": "Televisions",
+    "defaultWarrantyPeriod": 365,
+    "extendedWarrantyAvailable": true,
+    "commonIssues": [
+      "Screen burn-in",
+      "Audio problems",
+      "Connectivity issues",
+      "Remote control malfunction"
+    ],
+    "warrantyCovers": [
+      "Panel defects",
+      "Audio system failures",
+      "Smart TV functionality"
+    ],
+    "warrantyExcludes": [
+      "Physical damage",
+      "Burn-in from static images",
+      "External device compatibility"
+    ],
+    "avgPrice": 1299,
+    "releaseDate": "2023-03-15"
+  },
+  {
+    "id": "p_003",
+    "name": "KitchenAid Stand Mixer",
+    "brand": "KitchenAid",
+    "category": "Home Appliances",
+    "subcategory": "Kitchen Appliances",
+    "defaultWarrantyPeriod": 365,
+    "extendedWarrantyAvailable": false,
+    "commonIssues": [
+      "Motor burnout",
+      "Attachment problems",
+      "Bowl wobbling",
+      "Speed control issues"
+    ],
+    "warrantyCovers": [
+      "Motor defects",
+      "Electrical components",
+      "Manufacturing defects"
+    ],
+    "warrantyExcludes": [
+      "Normal wear and tear",
+      "Misuse damage",
+      "Attachments (separate warranty)"
+    ],
+    "avgPrice": 449,
+    "releaseDate": "2020-01-01"
+  },
+  {
+    "id": "p_004",
+    "name": "Honda Civic",
+    "brand": "Honda",
+    "category": "Automotive",
+    "subcategory": "Sedans",
+    "defaultWarrantyPeriod": 1095,
+    "extendedWarrantyAvailable": true,
+    "commonIssues": [
+      "Engine problems",
+      "Transmission issues",
+      "Electrical problems",
+      "Air conditioning failure"
+    ],
+    "warrantyCovers": [
+      "Engine and transmission",
+      "Electrical systems",
+      "Air conditioning",
+      "Suspension components"
+    ],
+    "warrantyExcludes": [
+      "Normal maintenance",
+      "Wear items (tires, brakes)",
+      "Accident damage",
+      "Modifications"
+    ],
+    "avgPrice": 24500,
+    "releaseDate": "2023-01-01"
+  },
+  {
+    "id": "p_005",
+    "name": "Dyson V15 Detect",
+    "brand": "Dyson",
+    "category": "Home Appliances",
+    "subcategory": "Vacuum Cleaners",
+    "defaultWarrantyPeriod": 730,
+    "extendedWarrantyAvailable": false,
+    "commonIssues": [
+      "Battery degradation",
+      "Suction loss",
+      "Filter clogging",
+      "Attachment breakage"
+    ],
+    "warrantyCovers": [
+      "Motor defects",
+      "Battery issues",
+      "Structural defects",
+      "Electronic components"
+    ],
+    "warrantyExcludes": [
+      "Filter replacements",
+      "Normal wear and tear",
+      "Misuse damage",
+      "Attachments after 1 year"
+    ],
+    "avgPrice": 749,
+    "releaseDate": "2021-03-24"
+  },
+  {
+    "id": "p_006",
+    "name": "MacBook Pro",
+    "brand": "Apple",
+    "category": "Electronics",
+    "subcategory": "Laptops",
+    "defaultWarrantyPeriod": 365,
+    "extendedWarrantyAvailable": true,
+    "commonIssues": [
+      "Keyboard problems",
+      "Screen issues",
+      "Battery swelling",
+      "Overheating"
+    ],
+    "warrantyCovers": [
+      "Hardware defects",
+      "Manufacturing issues",
+      "Software problems",
+      "Battery defects"
+    ],
+    "warrantyExcludes": [
+      "Physical damage",
+      "Liquid damage",
+      "Software issues from third-party apps",
+      "Normal battery wear"
+    ],
+    "avgPrice": 2499,
+    "releaseDate": "2023-10-30"
+  },
+  {
+    "id": "p_007",
+    "name": "Whirlpool Refrigerator",
+    "brand": "Whirlpool",
+    "category": "Home Appliances",
+    "subcategory": "Refrigerators",
+    "defaultWarrantyPeriod": 365,
+    "extendedWarrantyAvailable": true,
+    "commonIssues": [
+      "Cooling problems",
+      "Ice maker issues",
+      "Water dispenser problems",
+      "Door seal failure"
+    ],
+    "warrantyCovers": [
+      "Compressor defects",
+      "Cooling system",
+      "Ice maker components",
+      "Electronic controls"
+    ],
+    "warrantyExcludes": [
+      "Normal maintenance",
+      "Filter replacements",
+      "Cosmetic damage",
+      "Power surge damage"
+    ],
+    "avgPrice": 1899,
+    "releaseDate": "2022-01-01"
+  },
+  {
+    "id": "p_008",
+    "name": "Sony WH-1000XM5",
+    "brand": "Sony",
+    "category": "Electronics",
+    "subcategory": "Headphones",
+    "defaultWarrantyPeriod": 365,
+    "extendedWarrantyAvailable": false,
+    "commonIssues": [
+      "Battery degradation",
+      "Noise cancellation failure",
+      "Bluetooth connectivity",
+      "Padding wear"
+    ],
+    "warrantyCovers": [
+      "Electronic components",
+      "Battery defects",
+      "Manufacturing defects",
+      "Noise cancellation system"
+    ],
+    "warrantyExcludes": [
+      "Physical damage",
+      "Normal wear and tear",
+      "Water damage",
+      "Third-party device compatibility"
+    ],
+    "avgPrice": 399,
+    "releaseDate": "2022-05-12"
+  },
+  {
+    "id": "p_009",
+    "name": "Tesla Model 3",
+    "brand": "Tesla",
+    "category": "Automotive",
+    "subcategory": "Electric Vehicles",
+    "defaultWarrantyPeriod": 1460,
+    "extendedWarrantyAvailable": true,
+    "commonIssues": [
+      "Software glitches",
+      "Door handle problems",
+      "Paint issues",
+      "Charging problems"
+    ],
+    "warrantyCovers": [
+      "Battery and drive unit",
+      "Vehicle systems",
+      "Software updates",
+      "Manufacturing defects"
+    ],
+    "warrantyExcludes": [
+      "Normal wear items",
+      "Accident damage",
+      "Modifications",
+      "Supercharging degradation"
+    ],
+    "avgPrice": 47240,
+    "releaseDate": "2023-01-01"
+  },
+  {
+    "id": "p_010",
+    "name": "Rolex Submariner",
+    "brand": "Rolex",
+    "category": "Jewelry & Watches",
+    "subcategory": "Luxury Watches",
+    "defaultWarrantyPeriod": 1825,
+    "extendedWarrantyAvailable": false,
+    "commonIssues": [
+      "Movement accuracy",
+      "Crown problems",
+      "Bracelet wear",
+      "Water resistance"
+    ],
+    "warrantyCovers": [
+      "Movement defects",
+      "Manufacturing issues",
+      "Material defects",
+      "Water resistance failure"
+    ],
+    "warrantyExcludes": [
+      "Normal wear and tear",
+      "Damage from misuse",
+      "Unauthorized repairs",
+      "Cosmetic scratches"
+    ],
+    "avgPrice": 9150,
+    "releaseDate": "2020-09-01"
+  }
+]

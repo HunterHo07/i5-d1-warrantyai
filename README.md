@@ -1,36 +1,113 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://github.com/vercel/next.js/tree/canary/packages/create-next-app).
+# WarrantyAI - Smart Warranty Management Platform
 
-## Getting Started
+## 🚀 Startup Overview
 
-First, run the development server:
+**WarrantyAI** is an intelligent AI assistant that revolutionizes how people track, manage, and maximize their warranties, service schedules, and product coverage across all aspects of life.
+
+### The Problem We Solve
+- 70%+ of consumers lose receipts or forget warranty details
+- Manual tracking of warranties across electronics, appliances, vehicles, and home items is chaotic
+- People miss valuable service windows and warranty claims
+- No unified solution exists for comprehensive ownership management
+- Average household owns 25+ items with warranty/service coverage
+
+### Our Solution
+- **AI-Powered Receipt Scanning**: Upload receipts, invoices, or photos for instant product recognition
+- **Smart Extraction**: AI detects product details, brand, serial numbers, and warranty dates
+- **Proactive Reminders**: Never miss expiry dates or service windows again
+- **3D/AR Inventory**: Visualize your real-world ownership room-by-room
+- **Claim Assistance**: Guided warranty claims with document export
+- **Universal Coverage**: Electronics, appliances, vehicles, home items, even food freshness
+
+### Target Market
+- **Primary**: Everyday consumers, families, homeowners, car owners
+- **Secondary**: E-commerce buyers, tech-savvy users
+- **Enterprise**: SMBs managing multiple assets with warranty coverage
+
+### Competitive Advantage
+- **AI + Visual Inventory**: First platform combining AI extraction with 3D/AR visualization
+- **Comprehensive Coverage**: Beyond electronics - covers home, auto, food, and services
+- **Smart Lifecycle Management**: Not just tracking, but guiding service and claims
+- **Privacy-First**: Secure ownership proof for Web3/metaverse future
+
+### Key Features (MVP)
+1. **Manual Upload System**: Receipt/photo/email processing
+2. **AI Information Extraction**: Automated product and warranty detection
+3. **Smart Dashboard**: Centralized view with expiration alerts
+4. **Claim Assistant**: Step-by-step guidance with document export
+5. **Item Collection View**: Visual inventory management
+
+### Pricing Strategy
+- **Free Tier**: Manual upload, limited reminders, basic tracking
+- **Pro ($9.99/month)**: Auto-import, advanced alerts, AR/3D inventory
+- **Business API**: Custom pricing for product warranty sync
+
+### Mission Statement
+*"Help people protect what they own, simplify claims, and plan smarter. Make warranties and service tracking effortless and visual."*
+
+### Taglines
+- "Never miss a warranty again."
+- "Own smart. Live smart."
+- "Track, protect, and prove what's yours."
+
+---
+
+## 🛠 Technical Stack
+
+- **Framework**: Next.js v14
+- **Styling**: Tailwind CSS v3
+- **Animations**: GSAP with ScrollTrigger
+- **3D Graphics**: Three.js
+- **Demo Engine**: Phaser 3 (2D), Three.js (3D)
+- **Backend Simulation**: JSON + localStorage + cookies
+- **Deployment**: Frontend-only MVP
+
+## 🚀 Getting Started
 
 ```bash
+# Install dependencies
+npm install
+
+# Run development server
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+
+# Build for production
+npm run build
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+## 📁 Project Structure
 
-You can start editing the page by modifying `app/page.js`. The page auto-updates as you edit the file.
+```
+src/
+├── app/                 # Next.js App Router
+├── components/          # Reusable UI components
+├── lib/                # Utilities and helpers
+├── data/               # JSON data for simulation
+└── styles/             # Global styles and Tailwind config
+```
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+## 🎯 Development Roadmap
 
-## Learn More
+### Phase 1: MVP (Current)
+- Manual upload and AI extraction
+- Dashboard with reminders
+- Basic claim assistance
 
-To learn more about Next.js, take a look at the following resources:
+### Phase 2: Smart Integration
+- Gmail/e-commerce sync
+- Service history tracking
+- Enhanced AI recognition
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+### Phase 3: Advanced Features
+- Claim assistant with smart tips
+- Food/service reminders
+- Coverage optimization
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+### Phase 4: Future Vision
+- AR/3D inventory system
+- Ownership verification
+- Privacy modes and Web3 integration
 
-## Deploy on Vercel
+---
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+Built with ❤️ for smarter ownership management.
