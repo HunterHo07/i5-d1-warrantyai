@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import { Inter, JetBrains_Mono } from "next/font/google";
+import Navigation from "@/components/ui/Navigation";
 import "./globals.css";
 
 const inter = Inter({
@@ -16,53 +17,25 @@ const jetbrainsMono = JetBrains_Mono({
 
 export const metadata: Metadata = {
   title: "WarrantyAI - Never Miss a Warranty Again",
-  description: "Smart AI-powered warranty management platform. Track, manage, and get reminders for all your warranties, services, and coverage across electronics, home appliances, vehicles, and more.",
-  keywords: ["warranty", "AI", "management", "tracking", "receipts", "reminders", "claims"],
+  description: "Smart AI-powered warranty management platform. Track, manage, and maximize your warranties across electronics, home, vehicles, and more. Own smart. Live smart.",
+  keywords: "warranty management, AI, receipt tracking, product warranty, smart reminders, 3D inventory, AR visualization",
   authors: [{ name: "WarrantyAI Team" }],
   creator: "WarrantyAI",
   publisher: "WarrantyAI",
-  formatDetection: {
-    email: false,
-    address: false,
-    telephone: false,
-  },
-  metadataBase: new URL("https://warrantyai.com"),
-  alternates: {
-    canonical: "/",
-  },
+  robots: "index, follow",
   openGraph: {
-    title: "WarrantyAI - Never Miss a Warranty Again",
-    description: "Smart AI-powered warranty management platform. Track, manage, and get reminders for all your warranties.",
-    url: "https://warrantyai.com",
-    siteName: "WarrantyAI",
-    images: [
-      {
-        url: "/og-image.jpg",
-        width: 1200,
-        height: 630,
-        alt: "WarrantyAI - Smart Warranty Management",
-      },
-    ],
-    locale: "en_US",
     type: "website",
+    locale: "en_US",
+    url: "https://warrantyai.com",
+    title: "WarrantyAI - Smart Warranty Management Platform",
+    description: "Never miss a warranty again. AI-powered platform for tracking and managing all your warranties, service schedules, and product ownership.",
+    siteName: "WarrantyAI",
   },
   twitter: {
     card: "summary_large_image",
     title: "WarrantyAI - Never Miss a Warranty Again",
-    description: "Smart AI-powered warranty management platform. Track, manage, and get reminders for all your warranties.",
-    images: ["/og-image.jpg"],
+    description: "Smart AI-powered warranty management platform. Own smart. Live smart.",
     creator: "@warrantyai",
-  },
-  robots: {
-    index: true,
-    follow: true,
-    googleBot: {
-      index: true,
-      follow: true,
-      "max-video-preview": -1,
-      "max-image-preview": "large",
-      "max-snippet": -1,
-    },
   },
   icons: {
     icon: "https://raw.githubusercontent.com/HunterHo07/Portfolio_1/refs/heads/main/images/logo.webp",
@@ -78,17 +51,18 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html lang="en" className="dark">
+    <html lang="en" className="scroll-smooth">
       <head>
         <link rel="preconnect" href="https://fonts.googleapis.com" />
         <link rel="preconnect" href="https://fonts.gstatic.com" crossOrigin="anonymous" />
-        <meta name="theme-color" content="#0F0F23" />
-        <meta name="color-scheme" content="dark" />
       </head>
       <body
-        className={`${inter.variable} ${jetbrainsMono.variable} antialiased min-h-screen bg-background text-text-primary`}
+        className={`${inter.variable} ${jetbrainsMono.variable} font-sans antialiased bg-neural-900 text-white overflow-x-hidden`}
       >
-        {children}
+        <div className="min-h-screen bg-gradient-to-br from-neural-900 via-neural-800 to-primary-900">
+          <Navigation />
+          {children}
+        </div>
       </body>
     </html>
   );
